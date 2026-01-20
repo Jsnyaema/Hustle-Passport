@@ -1,73 +1,72 @@
-# Welcome to your Lovable project
+# Hustle Passport
 
-## Project info
+## 1. Cover Info
+**Team Name**: [Insert Team Name, e.g., Savannah Trust]
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+**Category**: Fintech / Financial Inclusion
 
-## How can I edit this code?
+**Members & Roles**: [Names] – Lead Dev, UI/UX Designer, Business Strategist
 
-There are several ways of editing your application.
+**Contact Email**: [Insert Email]
 
-**Use Lovable**
+## 2. Problem Statement (150–200 words)
+In the Nairobi metropolitan area, over 80% of the workforce operates within the informal economy. A significant population of high-earning digital freelancers and "Jua Kali" manufacturers possess substantial economic power but lack the formal documentation required by traditional financial systems. Currently, individuals are frequently denied U.S. study visas, business licenses, or bank mortgages because their wealth is fragmented across M-Pesa logs, informal "Chama" records, and digital invoices.
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+Traditional institutions utilize 20th-century models that prioritize payslips and tax returns, which are often incompatible with the reality of the Kenyan gig economy. This "paperwork wall" effectively treats successful entrepreneurs as high-risk entities. Evidence suggests that while mobile money penetration is near-universal, credit scoring remains regressive—punishing users for minor mobile-loan delays rather than rewarding consistent, high-volume revenue. This barrier prevents Nairobi's most productive youth from participating in global trade or securing the credit necessary to scale their operations.
 
-Changes made via Lovable will be committed automatically to this repo.
+## 3. Solution Overview (150–200 words)
+The Hustle Passport is a digital identity platform that translates the complexity of the informal economy into a verified financial "CV." The system aggregates fragmented data points—including M-Pesa transaction patterns, gig-platform earnings, and physical business inventory—into a unified, credible profile.
 
-**Use your preferred IDE**
+AI is central to this solution. Unlike traditional credit bureaus, the platform uses OpenAI to parse unstructured financial data, distinguishing between business revenue and personal expenditure to recognize growth patterns that formal banks ignore. The primary differentiator is the creation of a "Credibility Report" recognized by both local banks and international entities, such as the U.S. Embassy for financial verification. Users maintain full ownership of their data in a secure vault, allowing them to export their financial reputation wherever it is required. This product is built specifically for young digital workers and SME owners ready to transition from informal operations to global financial opportunities.
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+## 4. Business/Impact Model (100–150 words)
+The Hustle Passport provides immediate financial visibility to the "unbanked but high-earning" youth. The primary beneficiaries are the 1.2 million Kenyan freelancers and Jua Kali innovators who gain a formal method to prove their creditworthiness.
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+Sustainability: The model follows a B2B2C approach, where users pay a nominal fee for a verified "Passport" export, and financial institutions or embassies pay for access to a verification API. Value Created: This creates a "Trust Bridge" between Kenya and the U.S., making it easier for American investors to vet and fund Kenyan startups. As the platform scales across the East African Community (EAC), it moves the regional economy from undocumented survival toward data-backed growth.
 
-Follow these steps:
+## 5. Technical Approach (100–150 words)
+The architecture leverages a robust U.S. technology stack for localization:
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+**OpenAI**: Utilized for intelligent data parsing of M-Pesa SMS threads and business logs.
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+**AWS**: AWS Lambda handles real-time data processing, while AWS Secrets Manager ensures all personal financial information is encrypted to global privacy standards (NDPA).
 
-# Step 3: Install the necessary dependencies.
-npm i
+**Google Cloud**: Document AI is used to scan and verify physical trade licenses, while Google Identity provides secure, biometric-linked authentication.
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
+Key Demo: A functional MVP capable of ingesting an M-Pesa PDF and generating a one-page "Financial Credibility Summary." Privacy: Data is encrypted at rest and in transit, ensuring that users retain control over who accesses their financial "Passport."
 
-**Edit a file directly in GitHub**
+## 6. Next Steps (5–6 bullets)
+- Month 1: Pilot with a cohort of 50 Nairobi-based freelancers to refine the AI scoring model.
+- Month 2: Establish partnerships with local micro-finance institutions for API integration.
+- Month 4: Seek a "Letter of Support" or pilot partnership with diplomatic missions for visa verification use-cases.
+- Month 5: Integrate automated tax-compliance features (KRA) for users looking to formalize fully.
+- Month 6: Expand data ingestion to include regional mobile money providers in East Africa.
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## 7. The Ask (100 words)
+To move from a hackathon prototype to a market-ready solution, the team requires mentorship in international financial compliance and regulatory sandboxing. We are seeking partnerships with Kenyan banks and U.S. fintech organizations to validate our scoring algorithms. Furthermore, access to AWS credits and technical support for scaling our AI parsing engine would be critical. Finally, we are looking for early-stage seed funding to expand our pilot program and formalize the platform's security certifications to ensure the highest level of data integrity for our users.
 
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
+## Technologies Used
 This project is built with:
-
 - Vite
 - TypeScript
 - React
 - shadcn-ui
 - Tailwind CSS
 
-## How can I deploy this project?
+## Development Setup
+The only requirement is having Node.js & npm installed.
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
+Follow these steps:
+```sh
+# Step 1: Clone the repository
+git clone https://github.com/Jsnyaema/Hustle-Passport.git
 
-## Can I connect a custom domain to my Lovable project?
+# Step 2: Navigate to the project directory
+cd Hustle-Passport
 
-Yes, you can!
+# Step 3: Install the necessary dependencies
+npm install
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+# Step 4: Start the development server
+npm run dev
+```
